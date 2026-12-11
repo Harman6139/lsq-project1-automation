@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-20T20:55:09.467367+00:00",
+  "generated_at": "2026-12-11T06:22:50.962223+00:00",
   "drive_folder_url": "https://drive.google.com/drive/folders/1MgFc1OMXcFoTzDgcfpae1n_cKhDuDOzq?usp=drive_link",
   "github_repo_url": "https://github.com/Harman6139/lsq-project1-automation",
   "overleaf_workspace_url": "",
@@ -10,8 +10,8 @@
       "description": "Viewer-ready current Project 1 monthly update PDF.",
       "group": "project1_monthly",
       "folder_path": "Project Monthly Update",
-      "bytes": 222181,
-      "sha256": "d10f50813b4b9a87ab0fb82db41fff0be2dcb8a7a42f9de1e99293ef7d73795a"
+      "bytes": 222101,
+      "sha256": "4a4283295840bdb0081b51a602e60e0dada7cbccb4af9c951da0492c9963008d"
     },
     {
       "local_path": "Project_1_May2026_Update.xlsx",
@@ -19,8 +19,8 @@
       "description": "Current Project 1 monthly update Excel workbook.",
       "group": "project1_monthly",
       "folder_path": "Project Monthly Update",
-      "bytes": 32653,
-      "sha256": "f6aa5c97bbd36d8f18d5f65275de365a48388f3db680f47ed1f1fc9d539637a2"
+      "bytes": 32815,
+      "sha256": "778b01166a37c339e321efaaa165fe546c9b19e1544d73401fe5b112736dfd7a"
     },
     {
       "local_path": "Project_1_May2026_Update.tex",
@@ -28,8 +28,8 @@
       "description": "Current Project 1 monthly update LaTeX source.",
       "group": "project1_monthly",
       "folder_path": "Project Monthly Update",
-      "bytes": 6733,
-      "sha256": "3879f611ce3454d17288c93c839e9dc020cb5b43690c6d21e958606c97f8b79c"
+      "bytes": 6754,
+      "sha256": "738b77ecde9c261dbd1769d8269ddb79ce9ee39eee2d5d4e0b3dd2e0b4d2ec09"
     },
     {
       "local_path": "data/market_return_verification.csv",
@@ -38,7 +38,7 @@
       "group": "project1_monthly",
       "folder_path": "Project Monthly Update",
       "bytes": 626,
-      "sha256": "ac4abcf82bc8e55974e8070fd5071dbc3901427f2df3b89f03f15788a8bd765d"
+      "sha256": "18d2418e255c3c07bcf2f35491fbe4c99c29e142e3f373efa4c077d435479d49"
     },
     {
       "local_path": "isolated_excel/Table 2 - Current Update.xlsx",
@@ -46,8 +46,8 @@
       "description": "Isolated updated Table 2 workbook.",
       "group": "project1_monthly",
       "folder_path": "Project Monthly Update/Excel Tables",
-      "bytes": 6888,
-      "sha256": "6dcf32ea176876fcf9d3731dc27d6dcd8329dcdf45c5bc7d87efbb5714e1fd71"
+      "bytes": 6878,
+      "sha256": "d56536a3aefa9b0d7765d992a1f5d185ad9e0bb758942a2e55f5ee0f5815c080"
     },
     {
       "local_path": "isolated_excel/Table 4 - Current Update.xlsx",
@@ -55,8 +55,8 @@
       "description": "Isolated updated Table 4 workbook.",
       "group": "project1_monthly",
       "folder_path": "Project Monthly Update/Excel Tables",
-      "bytes": 6821,
-      "sha256": "4a7b604766847d64504af8e6079bed2614313ceecc4c7d2958034e803281e460"
+      "bytes": 6816,
+      "sha256": "47713b34a86a47e98fa5a08f16e53c71256b3de8d7d11a544286a47fe04bff2b"
     },
     {
       "local_path": "isolated_excel/Table 2 - Paper vs Current.xlsx",
@@ -64,8 +64,8 @@
       "description": "Isolated Table 2 comparison workbook.",
       "group": "project1_monthly",
       "folder_path": "Project Monthly Update/Excel Tables",
-      "bytes": 6781,
-      "sha256": "cc7658eec8bab82fd055a3dec637e93a6b82269c80ed1fcbeecfd2ddcf2feae8"
+      "bytes": 6771,
+      "sha256": "009808eb2bc697b258d5549e2e180a53898160cc6f9a6400177cba68ff3c6f3d"
     },
     {
       "local_path": "isolated_excel/Table 4 - Paper vs Current.xlsx",
@@ -73,8 +73,8 @@
       "description": "Isolated Table 4 comparison workbook.",
       "group": "project1_monthly",
       "folder_path": "Project Monthly Update/Excel Tables",
-      "bytes": 6683,
-      "sha256": "5f4c768de5fc1167020cee3cdd43640912219d3a73c6f7ddc688033b75f0eaa6"
+      "bytes": 6672,
+      "sha256": "7faff5205744f8164201bdce0ac5eaeb1bac7c575503e54947ca43b2f9b2ce47"
     },
     {
       "local_path": "isolated_excel/Regression - Alpha and Beta.xlsx",
@@ -82,8 +82,8 @@
       "description": "Isolated regression workbook.",
       "group": "project1_monthly",
       "folder_path": "Project Monthly Update/Excel Tables",
-      "bytes": 6312,
-      "sha256": "2abb4170b877312a01be1f1b0418507af168a6c46518b78dc9d30db22aa4f3c9"
+      "bytes": 6310,
+      "sha256": "f1e67259a1c95f777e8f41a37554d673618a186ea5eb99cb7a39585aee60b0ec"
     },
     {
       "local_path": "isolated_excel/Serial Correlation Diagnostics.xlsx",
@@ -92,7 +92,7 @@
       "group": "project1_monthly",
       "folder_path": "Project Monthly Update/Excel Tables",
       "bytes": 6323,
-      "sha256": "25a78cb8d6bd1de9e7fd2239588d18fcaffd7524ce200db834a024c4d3165487"
+      "sha256": "7c7ccd53a6e36efbadf8a2edd3fd86be55c9607ad338f02fc5d79abb419a6fef"
     },
     {
       "local_path": "isolated_excel/Newey-West Inference.xlsx",
@@ -101,7 +101,7 @@
       "group": "project1_monthly",
       "folder_path": "Project Monthly Update/Excel Tables",
       "bytes": 6499,
-      "sha256": "0c10a8cf8a0ceedeba530dbed4c8f73bfa7f55d0f4cfa6dd8a66c36fa367d5cd"
+      "sha256": "90bea536ffd93646b93c68b386ef8dd3614a49866f41d8ccdfd291f015fba832"
     },
     {
       "local_path": "isolated_excel/MPPM Recalculation.xlsx",
@@ -109,8 +109,8 @@
       "description": "Reproducible MPPM recalculation for Fund X, S&P 500 Total Return, and NVIDIA.",
       "group": "project1_monthly",
       "folder_path": "Project Monthly Update/Excel Tables",
-      "bytes": 17134,
-      "sha256": "bd7c81b025dddc41f2403c02dbc52680391d46e276ec812dd9e463f58dd19118"
+      "bytes": 17189,
+      "sha256": "2cca00a60b04645256395d717610f74699b8256ec687267e987388fa816dbf1f"
     },
     {
       "local_path": "isolated_excel/LSQ Returns - Current.xlsx",
@@ -118,8 +118,8 @@
       "description": "Current LSQ monthly return series.",
       "group": "project1_monthly",
       "folder_path": "Project Monthly Update/Return Series",
-      "bytes": 9911,
-      "sha256": "3a6ab8ff137f6950dfe1ae9bbd1ee1fcd78c674dae2088c6e5c553d7e5baf4cf"
+      "bytes": 9942,
+      "sha256": "b4d854a9b567c28d4c93048a51cd410412ba7c8bba7bfbe3b77087fcf319b2cb"
     },
     {
       "local_path": "isolated_excel/S&P 500 Total Return - Current.xlsx",
@@ -127,8 +127,8 @@
       "description": "Current S&P 500 Total Return month-end adjusted-close series.",
       "group": "project1_monthly",
       "folder_path": "Project Monthly Update/Return Series",
-      "bytes": 13604,
-      "sha256": "6da0f6979f0bd98eda7f4de9870f7894fe73aee9de084d099da7fdae50e71d36"
+      "bytes": 13666,
+      "sha256": "84bbbd644537af030022cd2689ad4eb55ce4bc200f3ebbe7d4685b93bb8f251a"
     },
     {
       "local_path": "isolated_excel/NVIDIA Returns - Current.xlsx",
@@ -136,8 +136,8 @@
       "description": "Current NVIDIA month-end adjusted-close return series.",
       "group": "project1_monthly",
       "folder_path": "Project Monthly Update/Return Series",
-      "bytes": 14293,
-      "sha256": "8335c493377a1d6257b1c91e104f7b2440ee9a869b1a31ea68fe3ee6fa521ec0"
+      "bytes": 14378,
+      "sha256": "0c408485879e05fdaef41476cb2f41252e96a6f748f49bf074dd7a9dfb3f3bf0"
     },
     {
       "local_path": "isolated_excel/Market Data Reconciliation - May 2026.xlsx",
