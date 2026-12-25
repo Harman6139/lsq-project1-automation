@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T17:35:34",
+  "generated_at": "2026-12-25T19:10:29",
   "source": "spartan",
   "simulation": false,
   "source_file": "data/LSQ_latest_spartan.pdf",
   "spartan_url": "https://spartanfunds.ca/wp-content/uploads/2021/11/LSQ-Oct21.pdf",
   "spartan_pdf_sha256": "7485e6046f3ecce051dff870469fba9c204923064a5478a60e9ab29a67d9891f",
   "spartan_pdf_downloaded_this_run": true,
-  "spartan_pdf_fetched_at": "2026-12-20T17:35:33+00:00",
+  "spartan_pdf_fetched_at": "2026-12-25T19:10:28+00:00",
   "estimated_months": [
     "2026-11"
   ],
@@ -26,6 +26,6 @@
   "mppm_annualization": "(1 + monthly log certainty equivalent)^12 - 1",
   "lsq_mppm_annual_percent": 46.34347791257029,
   "sp500tr_mppm_annual_percent": 11.802631689457076,
-  "nvda_mppm_annual_percent": 20.483436579754645,
+  "nvda_mppm_annual_percent": 20.483441724849506,
   "compile_status": "Skipped PDF compilation."
 }
